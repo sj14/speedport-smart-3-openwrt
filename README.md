@@ -250,6 +250,11 @@ the separate `bootcore` MTD partition.
 
 ## Vendor sources and preservation
 
+The [R5.0.001.2 reference snapshot](reference/R5.0.001.2/) preserves
+the SDK configurations, symbol tables, license texts and repository revisions.
+Replaying the 2019 mirror's 253 patches on Linux 4.9.109 reproduced the
+entire tracked kernel source tree in the MagentaCLOUD build directory.
+
 - [Download the Smart 3 GPL archive from MagentaCLOUD](https://magentacloud.de/s/WmtW4nQLXT6FMA5)
 - [ArrØw's post about the release on chaos.social](https://chaos.social/@heyaitsarrow/117787390603032421)
 
@@ -261,10 +266,11 @@ SHA-256 of the original local download (approximately 1.9 GiB):
 
 This hash identifies the copy examined here. It is not a vendor-provided
 checksum. Keep a separate, unmodified backup of the archive and record
-the retrieval date. An
+the retrieval date. The
 [older GitLab mirror](https://gitlab.com/gplmirror/telekom-speedport-smart-3)
-from 2019 also contains `Arc_OpenSource_ReadMe.txt`. We have not established
-whether it covers the same release.
+from 2019 also contains `Arc_OpenSource_ReadMe.txt`. The archives differ
+in package versions, configuration and build artifacts despite sharing the
+same kernel sources.
 
 The SDK is a reference for hardware and image formats. We have not verified
 that it can reproduce the complete Telekom firmware. `openwrt/LICENSE`

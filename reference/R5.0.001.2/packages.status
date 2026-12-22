@@ -1,0 +1,48 @@
+ D libs/confuse/Makefile
+ D libs/glib2/Makefile
+ D libs/libaudiofile/Makefile
+ M libs/libcap/Makefile
+ D libs/libgee/Makefile
+ D libs/speex/Makefile
+ D mail/ssmtp/Makefile
+ D multimedia/minidlna/Makefile
+ D net/ntpclient/Makefile
+ D net/p910nd/Makefile
+ D utils/dbus/Makefile
+ D utils/ntfs-3g/Makefile
+ M utils/usbmuxd/Makefile
+?? libs/confuse/MakefileX
+?? libs/glib2/MakefileX
+?? libs/libaudiofile/MakefileX
+?? libs/libgee/MakefileX
+?? libs/libwebsockets/patches/0001_ssl.patch
+?? libs/speex/MakefileX
+?? mail/ssmtp/MakefileX
+?? multimedia/minidlna/MakefileX
+?? net/ntpclient/MakefileX
+?? net/openssh/patches/301_3des_build_with_openssl111.patch
+?? net/openssh/patches/302_bf1_build_with_openssl111.patch
+?? net/openssh/patches/303_cipher_build_with_openssl111.patch
+?? net/openssh/patches/304_cipher_build_with_openssl111.patch
+?? net/openssh/patches/305_dh_build_with_openssl111.patch
+?? net/openssh/patches/306_dh_build_with_openssl111.patch
+?? net/openssh/patches/307_digest_build_with_openssl111.patch
+?? net/openssh/patches/308_kexdhc_build_with_openssl111.patch
+?? net/openssh/patches/309_kexdhs_build_with_openssl111.patch
+?? net/openssh/patches/310_kexgexc_build_with_openssl111.patch
+?? net/openssh/patches/311_kexgexs_build_with_openssl111.patch
+?? net/openssh/patches/312_monitor_build_with_openssl111.patch
+?? net/openssh/patches/313_rsa_build_with_openssl111.patch
+?? net/openssh/patches/314_ssh-dss_build_with_openssl111.patch
+?? net/openssh/patches/315_ssh-ecdsa_build_with_openssl111.patch
+?? net/openssh/patches/316_ssh-keygen_build_with_openssl111.patch
+?? net/openssh/patches/317_ssh-pkcs11-c_build_with_openssl111.patch
+?? net/openssh/patches/318_ssh-pkcs11_build_with_openssl111.patch
+?? net/openssh/patches/319_ssh-rsa_build_with_openssl111.patch
+?? net/openssh/patches/320_sshkey_build_with_openssl111.patch
+?? net/p910nd/MakefileX
+?? utils/dbus/MakefileX
+?? utils/ntfs-3g/MakefileX
+?? utils/usbmuxd/files/usbmuxd.init
+?? utils/usbmuxd/patches/010-config.patch
+?? utils/usbmuxd/patches/011-arc-restart-usbmuxd-if-get-no-serial.patch
