@@ -79,3 +79,27 @@ trees, build outputs, LuCI and the expanded OpenWrt configuration. Of 76
 changed shared paths, 71 are under `openwrt/package/`. The device profile
 adds USB networking options including CDC Ethernet, iPhone tethering and
 RNDIS. The UGW feed and Linux patch series match the mirror.
+
+## Useful paths relative to `ugw_sw/`
+
+| Path | Contents |
+|---|---|
+| `README.txt`, `ugw_version` | SDK 8.1.1. Vendor instructions: run `ugw-prepare-all.sh`, enter `openwrt/`, select a profile with `./scripts/ltq_change_environment.sh switch`, then run `make` (untested). |
+| `openwrt/.config` | `intel_mips/xrx500`, `GRX550_2000_OPENSRC`, SquashFS, external kernel tree. U-Boot settings around line 2556, `NET_RAM` on line 2727. |
+| `openwrt/.git` | Last included commit `ded56f3d54`, dated 2018-12-18 |
+| `feeds/ugw/targets/intel_mips/image/xrx500.mk` | NAND image, kernel addresses, generic open-source profile at line 29 |
+| `feeds/ugw/targets/intel_mips/dts/easy550_anywan.dts` | Reference board; includes `easy550_V1_anywan.dts` |
+| `feeds/ugw/bootloader/open_uboot/patches/` | Includes `101-common-platform-scripts.patch` and `503-board-grx500.patch` |
+| `source/linux_grx550_gw/` | Linux 4.9.109, `.config`, `arch/mips/lantiq/grx500/`, `drivers/` |
+| `source/linux_patches/`, `patches/` | Kernel and build system patches |
+
+## Why does the extracted SDK occupy 3.8 GiB?
+
+| Path | Disk usage | Contents |
+|---|---:|---|
+| `source/linux_grx550_gw/` | 1.3 GiB | Kernel tree including 2,393 object files (288 MiB), `vmlinux` and temporary linker output |
+| `source/linux/` | 1.2 GiB | Second kernel tree including 369 MiB of Git data |
+| `source/linux_patches/` | 18 MiB | Patches |
+| `openwrt/` | 799 MiB | Includes 554 MiB of downloads and 152 MiB of Git data |
+| `dl/` | 524 MiB | All files except `util-linux-2.32.tar.xz` have identical copies in `openwrt/dl/`, including GCC 6.3.0, Linux 4.9 and Boost |
+| `feeds/`, `patches/` | 57 and 4.7 MiB | Packages and patches |
