@@ -87,6 +87,7 @@ Replaying the 2019 mirror's 253 patches on Linux 4.9.109 reproduced the
 entire tracked kernel source tree in the MagentaCLOUD build directory.
 
 - [Download the Smart 3 GPL archive from MagentaCLOUD](https://magentacloud.de/s/WmtW4nQLXT6FMA5)
+- [Internet Archive mirror of the Smart 3 GPL archive](https://archive.org/details/smart-3-r-5.0.001.2-open-source-gpl.tar)
 - [ArrØw's post about the release on chaos.social](https://chaos.social/@heyaitsarrow/117787390603032421)
 
 SHA-256 of the original local download (approximately 1.9 GiB):
